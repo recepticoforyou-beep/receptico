@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Recepico</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
 
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
@@ -11,7 +15,7 @@
     />
     <style>
       .wave {
-        background-image: url("images/main.svg");
+        background-image: url("image/main.svg");
         background-size: cover;
         background-position: bottom;
         height: 450px;
@@ -32,6 +36,34 @@
         color: #fff;
         padding: 60px 20px;
       }
+
+      body {
+        font-family: "Open Sans", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      h5 {
+        font-family: "Playfair Display", serif;
+        padding: 14px 8px;
+      }
+
+      h1,
+      h3,
+      h5 {
+        color: #ff9900;
+      }
+
+      .feature-screen {
+        width: 260px;
+        height: 280px;
+      }
+
+      .feature-text {
+        max-width: 250px;
+        margin-left: 14px;
+      }
     </style>
   </head>
   <body>
@@ -39,7 +71,7 @@
       <div class="container-fluid">
         <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
           <img
-            src="images/logo.svg"
+            src="image/logo.svg"
             alt="Logo"
             width="30"
             height="30"
@@ -76,8 +108,8 @@
       </div>
     </section>
 
-    <section class="text-center py-5">
-      <div class="container">
+    <section class="text-center py-5 mt-4 mb-5">
+      <div class="container px-3">
         <h2 class="fw-bold mb-3">
           Inspiration for every taste. Simplicity for every day!
         </h2>
@@ -90,51 +122,130 @@
       </div>
     </section>
 
-    <section class="features">
+    <section class="features py-5">
       <div class="container">
-        <div class="row g-4">
-          <div class="col-md-4">
-            <h5>Create your recipe</h5>
-            <p>
-              Bring your culinary ideas to life! Add the author's recipe, choose
-              a photo, write the ingredients, cooking steps — and save it
-              forever.
-            </p>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-5 mb-5 d-flex align-items-start">
+            <img
+              src="screen/creating.png"
+              alt="Recipe"
+              class="feature-screen me-3"
+            />
+            <div class="feature-text">
+              <h5>Create your recipe</h5>
+              <p>
+                Bring your culinary ideas to life! Add the author's recipe,
+                choose a photo, write the ingredients, cooking steps — and save
+                it forever. Share inspiration with others or keep your favorite
+                dishes just for yourself. Your kitchen — your rules.
+              </p>
+            </div>
           </div>
-          <div class="col-md-4">
-            <h5>Convenient search</h5>
-            <p>
-              Find the perfect meals in seconds. Filters by type of food,
-              complexity, calories, and more.
-            </p>
+
+          <div class="col-md-5 mb-5 d-flex align-items-start">
+            <img
+              src="screen/filters.png"
+              alt="Search"
+              class="feature-screen me-3"
+            />
+            <div class="feature-text">
+              <h5>Convenient search</h5>
+              <p>
+                Find the perfect meals in seconds. Choose filters by type of
+                food intake, complexity, number of calories, type of dish or
+                diet. Receptico will help you quickly find exactly what you want
+                to cook today.
+              </p>
+            </div>
           </div>
-          <div class="col-md-4">
-            <h5>Books</h5>
-            <p>
-              Create your own recipe collections — for inspiration, convenience
-              and preservation of your favorite dishes.
-            </p>
+
+          <div class="col-md-5 mb-5 d-flex align-items-start">
+            <img
+              src="screen/cookbook.png"
+              alt="Books"
+              class="feature-screen me-3"
+            />
+            <div class="feature-text">
+              <h5>Saving in cookbooks</h5>
+              <p>
+                Create your own recipe collections — for inspiration,
+                convenience and preservation of your favorite dishes. Add
+                recipes to the desired book: "Breakfasts", "For guests", "From
+                my childhood" or any other. Everything important — is always at
+                hand.
+              </p>
+            </div>
           </div>
-          <div class="col-md-4">
-            <h5>Saving in cookbooks</h5>
-            <p>
-              Add recipes to different cookbooks like "Breakfasts", "For guest",
-              "From my childhood".
-            </p>
-          </div>
-          <div class="col-md-4">
-            <h5>Shopping list</h5>
-            <p>
-              Add ingredients from recipes to a convenient shopping list.
-              Everything you need is in your phone.
-            </p>
+
+          <div class="col-md-5 mb-5 d-flex align-items-start">
+            <img
+              src="screen/shopping_list.png"
+              alt="Shopping"
+              class="feature-screen me-3"
+            />
+            <div class="feature-text">
+              <h5>Shopping list</h5>
+              <p>
+                Add ingredients from recipes to a convenient shopping list. View
+                everything you need right on your phone so you don't forget
+                anything in the store. Save your time and go grocery shopping
+                with pleasure.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="bg-dark text-center text-white py-3">
-      <p class="mb-0">&copy; 2025 Recepico</p>
+    <section class="gallery py-5">
+      <div class="container">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-3 d-flex justify-content-center">
+            <img
+              src="screen/asian_food.png"
+              alt="Food 1"
+              class="img-fluid rounded"
+              width="265"
+              height="370"
+            />
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img
+              src="screen/baner.png"
+              alt="Food 2"
+              class="img-fluid rounded"
+              width="660"
+              height="370"
+            />
+          </div>
+          <div class="col-md-3 d-flex justify-content-center">
+            <img
+              src="screen/arab_food.png"
+              alt="Food 3"
+              class="img-fluid rounded"
+              width="165"
+              height="370"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center py-5 bg-light">
+      <p class="h5 text-purple mb-2">Any questions?</p>
+      <p class="text-muted mb-0">
+        For detailed information about the project, send an email to
+        <a
+          href="mailto:kinetic.vision.studio.2025@gmail.com"
+          class="text-purple fw-bold"
+          >kinetic.vision.studio.2025@gmail.com</a
+        >
+      </p>
+      <p class="text-muted mt-3 mb-0">© 2025 Receptico. All rights reserved.</p>
+      <p class="text-muted mb-0">
+        Receptico is owned and operated by Sole Proprietorship Alekseienko
+        Kyrylo Vladyslavovych.
+      </p>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
