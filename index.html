@@ -13,98 +13,21 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    <style>
-      .wave {
-        background-image: url("image/main.svg");
-        background-size: cover;
-        background-position: bottom;
-        height: 450px;
-      }
-      .wave::after {
-        content: "";
-        position: absolute;
-        bottom: -1px;
-        left: 0;
-        width: 100%;
-        height: 100px;
-        background: url("https://svgshare.com/i/uQS.svg") no-repeat center
-          bottom;
-        background-size: cover;
-      }
-      .features {
-        background: #2c2c2c;
-        color: #fff;
-        padding: 60px 20px;
-      }
 
-      body {
-        font-family: "Open Sans", sans-serif;
-      }
-
-      h1,
-      h2,
-      h3,
-      h5 {
-        font-family: "Playfair Display", serif;
-        padding: 14px 8px;
-      }
-
-      h1,
-      h3,
-      h5 {
-        color: #ff9900;
-      }
-
-      .feature-screen {
-        width: 260px;
-        height: 280px;
-      }
-
-      .feature-text {
-        max-width: 250px;
-        margin-left: 14px;
-      }
-    </style>
+    <link rel="stylesheet" href="css/main-style.css" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container-fluid">
-        <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
-          <img
-            src="image/logo.svg"
-            alt="Logo"
-            width="30"
-            height="30"
-            class="me-2"
-          />
-          Kinetic Vision Studio
-        </a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="#">Main</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">History</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">Team</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">Legal</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+    <div id="header"></div>
 
     <section class="wave">
       <div
         class="container text-center text-white d-flex flex-column justify-content-center h-100"
       >
         <h1 class="fw-bold">Recepico</h1>
-        <p class="lead">is your assistant in finding delicious combinations</p>
+
+        <p class="fst-italic py-3">
+          is your assistant in finding delicious combinations
+        </p>
       </div>
     </section>
 
@@ -125,11 +48,13 @@
     <section class="features py-5">
       <div class="container">
         <div class="row g-4 justify-content-center">
-          <div class="col-md-5 mb-5 d-flex align-items-start">
+          <div
+            class="col-md-5 mb-5 d-flex flex-column flex-md-row align-items-start"
+          >
             <img
               src="screen/creating.png"
               alt="Recipe"
-              class="feature-screen me-3"
+              class="feature-screen me-md-3 mb-3 mb-md-0 img-fluid"
             />
             <div class="feature-text">
               <h5>Create your recipe</h5>
@@ -142,11 +67,13 @@
             </div>
           </div>
 
-          <div class="col-md-5 mb-5 d-flex align-items-start">
+          <div
+            class="col-md-5 mb-5 d-flex flex-column flex-md-row align-items-start"
+          >
             <img
               src="screen/filters.png"
               alt="Search"
-              class="feature-screen me-3"
+              class="feature-screen me-md-3 mb-3 mb-md-0 img-fluid"
             />
             <div class="feature-text">
               <h5>Convenient search</h5>
@@ -159,11 +86,13 @@
             </div>
           </div>
 
-          <div class="col-md-5 mb-5 d-flex align-items-start">
+          <div
+            class="col-md-5 mb-5 d-flex flex-column flex-md-row align-items-start"
+          >
             <img
               src="screen/cookbook.png"
               alt="Books"
-              class="feature-screen me-3"
+              class="feature-screen me-md-3 mb-3 mb-md-0 img-fluid"
             />
             <div class="feature-text">
               <h5>Saving in cookbooks</h5>
@@ -177,11 +106,13 @@
             </div>
           </div>
 
-          <div class="col-md-5 mb-5 d-flex align-items-start">
+          <div
+            class="col-md-5 mb-5 d-flex flex-column flex-md-row align-items-start"
+          >
             <img
               src="screen/shopping_list.png"
               alt="Shopping"
-              class="feature-screen me-3"
+              class="feature-screen me-md-3 mb-3 mb-md-0 img-fluid"
             />
             <div class="feature-text">
               <h5>Shopping list</h5>
@@ -197,10 +128,10 @@
       </div>
     </section>
 
-    <section class="gallery py-5">
-      <div class="container">
+    <section class="gallery py-4">
+      <div class="container-fluid">
         <div class="row justify-content-center g-4">
-          <div class="col-md-3 d-flex justify-content-center">
+          <div class="col-md-1 d-flex justify-content-center">
             <img
               src="screen/asian_food.png"
               alt="Food 1"
@@ -218,7 +149,7 @@
               height="370"
             />
           </div>
-          <div class="col-md-3 d-flex justify-content-center">
+          <div class="col-md-1 d-flex justify-content-center">
             <img
               src="screen/arab_food.png"
               alt="Food 3"
@@ -231,23 +162,31 @@
       </div>
     </section>
 
-    <footer class="text-center py-5 bg-light">
-      <p class="h5 text-purple mb-2">Any questions?</p>
-      <p class="text-muted mb-0">
+    <div class="container text-center py-4">
+      <h3 class="fw-bold mb-4" style="color: #3b0a78">Any questions?</h3>
+
+      <p class="fst-italic mb-2">
         For detailed information about the project, send an email to
+      </p>
+
+      <p class="mb-2">
         <a
           href="mailto:kinetic.vision.studio.2025@gmail.com"
-          class="text-purple fw-bold"
-          >kinetic.vision.studio.2025@gmail.com</a
+          class="fw-bold fst-italic"
+          style="color: #674ea7; text-decoration: none"
         >
+          kinetic.vision.studio.2025@gmail.com
+        </a>
       </p>
-      <p class="text-muted mt-3 mb-0">© 2025 Receptico. All rights reserved.</p>
-      <p class="text-muted mb-0">
-        Receptico is owned and operated by Sole Proprietorship Alekseienko
-        Kyrylo Vladyslavovych.
-      </p>
-    </footer>
+    </div>
 
+    <div id="footer"></div>
+
+    <script src="js/include.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      includeHTML("header", "bloc/header.html");
+      includeHTML("footer", "bloc/footer.html");
+    </script>
   </body>
 </html>
